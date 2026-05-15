@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useRef } from "react";
 import { NavLink, useLocation } from "react-router-dom";
-import universallogo from "../Assets/Images/Auth/cengagelogowhite.svg";
+import universallogo from "../Assets/Images/Auth/levelsynclogovertical.png";
 
 import SidebarLinkGroup from "./SidebarLinkGroup";
 import { sidebardata } from "../utils/Helpers/Commondata";
@@ -102,7 +102,7 @@ function Sidebar({ sidebarOpen, setSidebarOpen }) {
                 backgroundSize: "cover",
                 backgroundPosition: "center",
                 backgroundRepeat: "no-repeat",
-                height: "36px",
+                height: "50px",
                 width: "220px",
               }}
             ></div>
