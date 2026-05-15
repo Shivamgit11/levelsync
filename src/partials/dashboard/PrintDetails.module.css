@@ -1,0 +1,271 @@
+.backgroundbanner {
+    background-image: url(../images/pdfbanner.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    /* min-height: 150px; */
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.min_h_120imp {
+    min-height: none !important;
+    max-height: none !important;
+}
+
+.streetmaindiv h3 {
+    padding-top: 2rem;
+    color: #131523;
+    font-size: 3rem;
+}
+
+.streetmaindiv h4 {
+    padding-top: 0.8rem;
+    color: #70747B;
+    font-size: 1.3rem;
+}
+
+.streetmaindiv h5 {
+    padding-top: 0.8rem;
+    color: #667DD1;
+    font-size: 1.2rem;
+}
+
+.streetmaindiv h2 {
+    padding-top: 0.8rem;
+    color: #131523;
+    font-size: 1.3rem;
+    margin-bottom: 1rem;
+}
+
+.streetborderbottom {
+    display: flex;
+    border-bottom: 1px solid #131523;
+}
+
+.addressstreet h3 {
+    color: #131523;
+    font-size: 1rem;
+}
+
+.propertytypeimage {
+    background-repeat: no-repeat, repeat;
+    background-position: center;
+    background-image: url("../images/Transaction/active.png");
+    height: 250px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    background-size: contain;
+    align-items: center;
+}
+
+.realstateadvisor {
+
+    border-top: 5px solid #c0902c;
+}
+
+.realstateadvisor h3 {
+    color: #131523;
+    font-size: 14px;
+    padding-top: 1rem;
+}
+
+.realstateadvisor h4 {
+    font-size: 14px;
+    padding-top: 1rem;
+    color: #c0902c;
+}
+
+
+
+.addressstreet {
+    width: 50%;
+}
+
+
+
+
+
+
+
+/* media query start */
+@media screen and (max-width: 1450px) {
+    .backgroundbanner {
+        height: 115px;
+    }
+}
+
+.textContent {
+    margin-left: 30% !important;
+    padding-left: 30% !important;
+    /* Force the margin in print */
+    /* white-space: nowrap; */
+    /* Ensure no wrapping */
+    font-size: 18px;
+    /* Adjust font size if needed */
+}
+
+
+/* media query end */
+@media print {
+    .maindiv {
+        padding: 1rem;
+    }
+
+    .textContent {
+        margin-left: 200px !important;
+        /* Force the margin in print */
+        padding-left: 200px !important;
+        /* display: flex;
+        justify-content: end; */
+
+        /* white-space: nowrap; */
+        /* Ensure no wrapping */
+        font-weight: bold;
+        font-size: 18px;
+        /* Adjust font size if needed */
+    }
+
+    .text_redefiner {
+        display: flex;
+        justify-content: end;
+    }
+
+    .pb_10 {
+        padding-bottom: 5px !important;
+    }
+
+    .table-container {
+        overflow-x: auto;
+        /* Allow scrolling for large tables */
+    }
+
+    table {
+        width: 100% !important;
+        /* Ensure the table fits within the print layout */
+        table-layout: auto;
+        /* Adjust table layout to content */
+    }
+
+    .backgroundbanner img {
+        background-image: url(../images/pdfbanner.png);
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+        /* height: 150px; */
+        width: 100%;
+        display: flex;
+        break-inside: avoid;
+        color-adjust: exact !important;
+        justify-content: center;
+        align-items: center;
+        -webkit-print-color-adjust: exact !important;
+    }
+
+    .streetmaindiv h3 {
+        padding-top: 2rem;
+        color: #131523;
+        font-size: 3rem;
+    }
+
+    .streetmaindiv h4 {
+        padding-top: 0.8rem;
+        color: #70747B;
+        font-size: 1.4rem;
+    }
+
+    .streetmaindiv h5 {
+        padding-top: 0.8rem;
+        color: #667DD1;
+        font-size: 1.4rem;
+    }
+
+    .streetmaindiv h2 {
+        padding-top: 0.8rem;
+        color: #131523;
+        font-size: 1.5rem;
+    }
+
+    .streetborderbottom {
+        display: flex;
+        align-items: center;
+        border-bottom: 2px solid #131523;
+    }
+
+    .addressstreet h3 {
+        color: #131523;
+        font-size: 1.4rem;
+    }
+
+    .propertytypeimage img {
+        background-repeat: no-repeat, repeat;
+        background-position: center;
+        background-image: url("../images/Transaction/active.png");
+        height: 250px;
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        background-size: cover;
+        page-break-inside: avoid;
+        align-items: center;
+        -webkit-print-color-adjust: exact !important;
+    }
+
+    .realstateadvisor {
+        page-break-inside: avoid;
+        padding-top: 0.5rem;
+        border-top: 5px solid #c0902c;
+    }
+
+    .realstateadvisor h3 {
+        color: #131523;
+        font-size: 1.1rem;
+        padding-top: 1rem;
+    }
+
+    .realstateadvisor h4 {
+        font-size: 1.2rem;
+        padding-top: 1rem;
+        color: #c0902c;
+    }
+
+    .addressdddd {
+        display: flex;
+    }
+
+    .addressstreet {
+        width: 700px;
+    }
+
+    .dis_grid {
+        display: grid;
+    }
+
+    .grid_cols_5 {
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+    }
+
+    .col_span_2 {
+        grid-column: span 2 / span 2;
+    }
+
+    .col_span_3 {
+        grid-column: span 3 / span 3;
+    }
+
+    .sub_header {
+        font: "26px/1.5em Calibri";
+        background-color: "none";
+        margin-left: "30%",
+    }
+
+
+
+
+    /* media query start */
+
+    /* media query end */
+}
